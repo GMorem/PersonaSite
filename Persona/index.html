@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POA PRA TI — Guia Cultural e Lazer de Porto Alegre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo-area">
+      <img src="img/logo.png" alt="Logo POA PRA TI">
+      <span>POA PRA TI</span>
+    </a>
+
+    <button class="menu-toggle" id="menuBtn" aria-label="Abrir menu">=</button>
+
+    <nav id="menuNav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="evento1.html">Cinema Negro</a></li>
+        <li><a href="evento2.html">POA Encantada</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Descubra o que fazer em Porto Alegre sem gastar muito</h1>
+    <p>Reunimos eventos gratuitos e acessíveis, cultura, cinema e lazer perto de você — do Jardim Itu ao Centro Histórico.</p>
+    <img class="hero-banner-img" src="img/banner-poa.jpg" alt="Vista de Porto Alegre e Orla do Guaíba">
+  </section>
+
+  <main>
+    <section class="filtros-box">
+      <span class="filtros-titulo">Filtros Rápidos</span>
+      <div class="filtros-grid">
+        <select id="filtroRegiao">
+          <option value="todos">Região: Todas de POA</option>
+          <option value="centro">Centro Histórico</option>
+          <option value="praia-de-belas">Praia de Belas / Orla</option>
+        </select>
+
+        <select id="filtroPreco">
+          <option value="todos">Preço: Qualquer valor</option>
+          <option value="gratuito">100% Gratuito</option>
+          <option value="ate30">Até R$ 30 (Solidário)</option>
+        </select>
+
+        <select id="filtroData">
+          <option value="todos">Data: Dezembro 2026</option>
+          <option value="semana2">8 a 13 de Dezembro</option>
+          <option value="mes-todo">3 a 31 de Dezembro</option>
+        </select>
+
+        <button class="btn-filtrar" onclick="filtrarEventos()">Filtrar Rolês</button>
+      </div>
+    </section>
+
+    <h2 class="secao-titulo">Eventos Selecionados (Dezembro 2026)</h2>
+
+    <section class="eventos-lista" id="listaEventos">
+      <article class="card-evento" data-regiao="centro" data-preco="gratuito" data-data="semana2">
+        <div class="card-imagens">
+          <img src="img/evento1-capa.jpg" alt="7 Festival Cinema Negro em Ação">
+          <img src="img/evento1-foto2.jpg" alt="Programação cultural">
+        </div>
+        <div class="card-corpo">
+          <div class="card-tags">
+            <span class="tag-preco">Gratuito</span>
+            <span class="tag-transporte"> Ônibus: Linhas 492 / T1 / 620</span>
+          </div>
+          <h3>7 Festival Cinema Negro em Ação</h3>
+          <p class="card-info"><strong>Quando:</strong> 8 a 13 de dezembro de 2026</p>
+          <p class="card-info"><strong>Onde:</strong> Casa de Cultura Mario Quintana (Centro Histórico)</p>
+          <a href="evento1.html" class="btn-detalhes">Ver detalhes do evento</a>
+        </div>
+      </article>
+
+      <article class="card-evento" data-regiao="praia-de-belas" data-preco="ate30" data-data="mes-todo">
+        <div class="card-imagens">
+          <img src="img/evento2-capa.jpg" alt="Porto Alegre Encantada">
+          <img src="img/evento2-foto2.jpg" alt="Réveillon no Parque Harmonia">
+        </div>
+        <div class="card-corpo">
+          <div class="card-tags">
+            <span class="tag-preco">Gratuito / R$ 30 Solidário</span>
+            <span class="tag-transporte"> Ônibus: T1 / T7 / 171</span>
+          </div>
+          <h3>Porto Alegre Encantada & Réveillon</h3>
+          <p class="card-info"><strong>Quando:</strong> 3 a 31 de dezembro de 2026</p>
+          <p class="card-info"><strong>Onde:</strong> Parque Harmonia (Praia de Belas)</p>
+          <a href="evento2.html" class="btn-detalhes">Ver detalhes do evento</a>
+        </div>
+      </article>
+    </section>
+
+    <p id="mensagemVazia" style="display:none; text-align:center; margin-top:2rem; font-weight:600; color:var(--azul-guaiba);">
+      Nenhum evento encontrado com esses filtros. Tente selecionar "Todos".
+    </p>
+  </main>
+
+  <footer>
+    <div class="logo-area">
+      <img src="img/logo.png" alt="Logo POA PRA TI">
+      <span>POA PRA TI</span>
+    </div>
+    <p>Desenvolvedor: Gabriel  Projeto Integrador</p>
+    <p><a href="index.html">Voltar ao topo</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
